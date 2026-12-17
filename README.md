@@ -10,30 +10,31 @@ Website: https://www.motionui.net/help/after-effects-mcp
 
 ## Free and Pro
 
-Claude Code and Codex can use MotionUI's basic After Effects tools without a license: comps, layers, keyframes, easing, animation presets, basic text effects, rectangle rigs and frame renders. MotionUI Pro adds file import, the Figma import, sequencing, camera moves, cursors, Proximity, Pins&Grid, Matchcut, all text effects, reference analysis, scene review and all Premiere Pro tools.
+Claude Code, Codex and a chat in the Claude desktop app need MotionUI Pro for every After Effects tool, except `get_status`. Without a license, the MotionUI panel still works for animating by hand, with easing curves, animation presets, rectangle rigs and seven text effects.
 
 Plans: https://www.motionui.net/pro
 
 ## Tools
 
-59 tools in the current release (MotionUI app 2.0.11, After Effects panel 1.6.24).
+77 tools in the current release (MotionUI app 2.0.20, After Effects panel 1.7.1). All of them need MotionUI Pro, except `get_status`.
 
-| Area | Tools | Plan |
-|---|---|---|
-| Project and status | `get_status`, `get_guide`, `list_comps`, `inspect_comp`, `save_project`, `package_project`, `render_frame`, `set_time` | Free |
-| Comps and layers | `create_comp`, `duplicate_comp`, `set_comp`, `add_layer`, `set_layer`, `delete_layers`, `reorganize_layers`, `center_anchor` | Free |
-| Animation | `apply_animation_preset`, `apply_easing`, `adjust_timing`, `reset_animation`, `swing_through` | Free |
-| Text | `apply_text_effect` (basic effects free, all others Pro), `remove_text_effect` | Free |
-| Text gradient | `apply_text_gradient` | Pro |
-| Rectangle rigs | `rectangle_create`, `rectangle_convert`, `rectangle_add_null`, `rectangle_set_origin` | Free |
-| Styles | `list_styles`, `get_style`, `save_style`, `delete_style` | Free |
-| Sequencing | `apply_sequence`, `sequence_comps` | Pro |
-| Camera and cursor | `camera_path`, `create_cursor` | Pro |
-| Proximity | `proximity_create_effector`, `proximity_use_layer_as_effector`, `proximity_apply`, `proximity_remove` | Pro |
-| Pins&Grid | `pins_create_rig`, `pins_animate`, `pins_update`, `pins_restyle`, `pins_controller_style`, `pins_texture`, `pins_logo_guides`, `pins_clean_layers`, `pins_remove` | Pro |
-| Transitions | `matchcut_apply` | Pro |
-| Figma and files | `figma_status`, `figma_context`, `figma_view`, `figma_run`, `figma_frame_from_comp`, `build_scene`, `import_file` | Pro |
-| Reference and review | `analyze_reference`, `review_comp` | Pro |
+| Area | Tools |
+|---|---|
+| Project and status | `get_status`, `get_guide`, `list_comps`, `inspect_comp`, `save_project`, `package_project`, `set_time`, `close_viewers` |
+| Comps and layers | `create_comp`, `duplicate_comp`, `set_comp`, `delete_comp`, `precompose`, `add_layer`, `set_layer`, `duplicate_layer`, `delete_layers`, `reorganize_layers`, `center_anchor`, `set_layer_time`, `set_masks`, `set_markers` |
+| Animation and timing | `apply_animation_preset`, `apply_easing`, `adjust_timing`, `reset_animation`, `swing_through`, `apply_sequence`, `sequence_comps`, `mark_beats` |
+| Text | `apply_text_effect`, `remove_text_effect`, `apply_text_gradient` |
+| Effects and expressions | `list_effects`, `add_effect`, `set_expression`, `inflate_shape` |
+| Rectangle rigs | `rectangle_create`, `rectangle_convert`, `rectangle_add_null`, `rectangle_set_origin` |
+| Grids | `grid_create`, `grid_edit`, `grid_proximity` |
+| Camera, cursor and tracking | `camera_path`, `create_cursor`, `track_point` |
+| Proximity | `proximity_create_effector`, `proximity_use_layer_as_effector`, `proximity_apply`, `proximity_remove` |
+| Pins&Grid | `pins_create_rig`, `pins_animate`, `pins_update`, `pins_restyle`, `pins_controller_style`, `pins_texture`, `pins_logo_guides`, `pins_clean_layers`, `pins_remove` |
+| Transitions | `matchcut_apply` |
+| Styles | `list_styles`, `get_style`, `save_style`, `delete_style` |
+| Figma and files | `figma_status`, `figma_context`, `figma_view`, `figma_run`, `figma_frame_from_comp`, `build_scene`, `import_file` |
+| Cutting out a person (Mac only) | `cutout_subject` |
+| Rendering, reference and review | `render_frame`, `render_video`, `analyze_reference`, `review_comp` |
 
 ## Set it up
 
